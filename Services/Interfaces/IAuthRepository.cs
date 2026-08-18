@@ -12,5 +12,6 @@ public interface IAuthRepository
     Task<ApiResponse> ChangePasswordAsync (ChangePasswordRequest request);
     Task<ApiResponse> VerifyOtpAsync (VerifyOtpRequest request);
     Task<ApiResponse> ResendOtp (ResentOtpRequest request);
+    Task<ApiResponse> ForgotPasswordAsync(ForgotPasswordRequest request);
     
 }
